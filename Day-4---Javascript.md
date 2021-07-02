@@ -1,0 +1,5 @@
+Today we learned about javascript. We first learned about the types of data types, such as strings and booleans, and then we made our own superhero adder, which consisted of for loops, if loops, and new commands such as document.getElementById, and much more.
+
+This is my jstest home page, and don't forget to try clicking on the buttons on the navbar! The first one, is my friend and I's singularity studios home page, where you can play games, and more! The second link is the DownloadModules link, where we made python import modules that you can easily access and download! Using our modules, you can easily draw shapes. The third button, which is the Obbasdwiss one, is a made up word by my friend Daniel! The website isn't fully complete, but you can download a spam file to spam in our discord server, and also another word input system that is much simpler (feel free to inspect or open page source to see our code!)!
+
+[Homepage](https://feefeeil.github.io/Work/jstest.html)
